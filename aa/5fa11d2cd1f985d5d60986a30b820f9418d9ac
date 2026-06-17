@@ -1,0 +1,21 @@
+data/communities.json
+  s_6d0d1f347ef748::t_8af25fa39f78d3 582
+  s_6d0d1f347ef748::t_6c96bc6941c6a9 5,45-49,51-53,602
+  s_6d0d1f347ef748::t_54038f80846f13 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "aa5fa11d2cd1f985d5d60986a30b820f9418d9ac",
+  "prompts": {},
+  "sessions": {
+    "s_6d0d1f347ef748": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ed46e-3246-7f41-899e-1839f38e0347",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Nikita Bayev <nikita@bayev.kz>"
+    }
+  }
+}
